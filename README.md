@@ -14,7 +14,7 @@ The CCNA Study Generator is a mobile-friendly, single-page web application desig
 
 * Web Grounding: Content is generated using live Google Search results, ensuring accuracy and up-to-date information.
 
-##🛠 Prerequisites
+## Prerequisites
 
 To build and run this application, you need the following installed on your system:
 
@@ -27,10 +27,10 @@ To build and run this application, you need the following installed on your syst
 Installation Check (Cross-Platform)
 
 * Open your terminal (Bash on Linux/macOS, PowerShell/CMD on Windows) and run:
-
+```
 node -v
 npm -v
-
+```
 
 If these commands return version numbers, you are ready to proceed.
 
@@ -42,18 +42,18 @@ Step 1: Initialize the Project
 
 Start by creating the project folder and using npm to initialize a new Vite React app.
 
-# 1. Create a project directory and navigate into it
+1. Create a project directory and navigate into it
 mkdir ccna-study-app
 cd ccna-study-app
 
-# 2. Initialize a Vite project (select 'react' for framework, 'javascript' for variant)
-npm create vite@latest . -- --template react
+2. Initialize a Vite project (select 'react' for framework, 'javascript' for variant)
+`npm create vite@latest . -- --template react`
 
-# 3. Install the primary dependencies
-npm install
+3. Install the primary dependencies
+`npm install`
 
-# 4. Install the icon library used in the app
-npm install lucide-react
+4. Install the icon library used in the app
+`npm install lucide-react`
 
 
 Step 2: Add Files
